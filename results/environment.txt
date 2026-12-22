@@ -1,0 +1,13 @@
+CPU: Intel(R) Core(TM) i5-8350U CPU @ 1.70GHz
+Physical cores: 4
+Logical processors: 8
+Max clock (MHz): 1896
+RAM (GB): 15.9
+Computer model: Latitude 7390 2-in-1
+Operating system: Microsoft Windows 11 Pro build 26300
+64-bit process: True
+CLR version: 4.0.30319.42000
+.NET Framework: 4.8.10008
+Mains power: Offline
+Timer: Stopwatch, high resolution = True, frequency = 10000000 Hz
+Date: 2026-12-22 15:40

@@ -1,0 +1,9 @@
+Quantity,Value
+Mean levels per maze,14.64260
+Mean cells expanded per maze,36.37780
+Mean frontier width,2.48438
+Widest frontier,8
+Share of levels with one cell,0.23719
+Upper limit of speedup with 2 workers,1.64575
+Upper limit of speedup with 4 workers,2.34600
+Upper limit of speedup with 8 workers,2.48438

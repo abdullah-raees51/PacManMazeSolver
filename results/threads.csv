@@ -1,0 +1,4 @@
+Workers,Solves,SolvesWithTwoOrMoreThreads
+2,10000,317
+4,10000,1771
+8,10000,2179

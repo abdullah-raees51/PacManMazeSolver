@@ -1,0 +1,11 @@
+Id,Test,Checks,Result
+T1,Known shortest lengths of the 5 built-in layouts,25,PASS
+T2,Target next to start gives length 1,2,PASS
+T3,Invalid mazes are rejected,6,PASS
+T4,Lengths equal an independent distance-relaxation oracle,10000,PASS
+T5,Sequential = Version A = Version B on random mazes,80000,PASS
+T6,Every returned route is a legal path,10000,PASS
+T7,Version A claims every cell at most once,5000,PASS
+T8,Race stress: open grid solved repeatedly by 8 workers,20000,PASS
+T9,Version B really runs on more than one thread,1,PASS
+T10,Version A really runs blocks on more than one thread,30000,PASS
